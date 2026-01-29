@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Femmora - Premium Fashion Boutique</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👗</text></svg>">
+</head>
+<body class="light-mode">
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- Navbar -->
+    <nav class="premium-navbar navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="logo navbar-brand" href="#" id="logo">Femmora</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#" data-page="home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="shop">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="dashboard">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="orders">Orders</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex align-items-center">
+                    <!-- Search Bar -->
+                    <div class="input-group me-3 d-none d-lg-flex" style="width: 250px;">
+                        <span class="input-group-text bg-transparent border-end-0">
+                            <i class="fas fa-search text-muted"></i>
+                        </span>
+                        <input type="text" id="search-input" class="form-control border-start-0 ps-0" placeholder="Search...">
+                        <button id="clear-search" class="btn btn-outline-secondary border-start-0 d-none" type="button">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- User Actions -->
+                    <div id="user-actions" class="d-flex align-items-center">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                    
+                    <!-- Dark Mode Toggle -->
+                    <button id="dark-mode-toggle" class="btn btn-outline-secondary ms-3">
+                        <i id="dark-mode-icon" class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container-fluid px-0">
+        <!-- Hero Section -->
+        <div id="hero-section" class="premium-hero">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <h1 class="hero-title premium-heading">Timeless Elegance, Crafted for You</h1>
+                        <p class="hero-subtitle">Discover our exclusive collection of premium fashion pieces, meticulously designed for the modern woman who appreciates luxury and sophistication.</p>
+                        <button class="btn-premium" data-page="shop">Explore Collection</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page Content -->
+        <div class="container my-5" id="page-content">
+            <!-- Content will be loaded here -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3 class="footer-title">Femmora</h3>
+                    <p>Elevating fashion with timeless elegance and premium quality since 2024. Each piece is a statement of sophistication.</p>
+                    <div class="mt-4">
+                        <a href="#" class="text-decoration-none me-3"><i class="fab fa-instagram fa-lg text-light"></i></a>
+                        <a href="#" class="text-decoration-none me-3"><i class="fab fa-facebook fa-lg text-light"></i></a>
+                        <a href="#" class="text-decoration-none me-3"><i class="fab fa-pinterest fa-lg text-light"></i></a>
+                        <a href="#" class="text-decoration-none"><i class="fab fa-twitter fa-lg text-light"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5 class="text-uppercase mb-4" style="color: var(--premium-gold-light);">Shop</h5>
+                    <div class="footer-links">
+                        <a href="#" data-page="shop">New Arrivals</a>
+                        <a href="#" data-page="shop">Dresses</a>
+                        <a href="#" data-page="shop">Tops</a>
+                        <a href="#" data-page="shop">Outerwear</a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5 class="text-uppercase mb-4" style="color: var(--premium-gold-light);">Help</h5>
+                    <div class="footer-links">
+                        <a href="#">Contact Us</a>
+                        <a href="#">Shipping Info</a>
+                        <a href="#">Returns & Exchanges</a>
+                        <a href="#">Size Guide</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5 class="text-uppercase mb-4" style="color: var(--premium-gold-light);">Newsletter</h5>
+                    <p>Subscribe for exclusive offers and styling tips.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Your email address">
+                        <button class="btn btn-premium" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: rgba(255,255,255,0.1);">
+            <div class="text-center pt-3">
+                <p class="mb-0">&copy; 2024 Femmora. All rights reserved. Crafted with passion for fashion enthusiasts.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div class="modal fade premium-modal" id="authModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="authModalLabel">Welcome to Femmora</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="nav nav-tabs nav-fill mb-4" id="authTabs">
+                        <li class="nav-item">
+                            <button class="nav-link active" id="login-tab">Login</button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="nav-link" id="signup-tab">Sign Up</button>
+                        </li>
+                    </ul>
+                    
+                    <form id="authForm">
+                        <div class="mb-3">
+                            <label for="authUsername" class="form-label">Username</label>
+                            <input type="text" class="form-control form-control-premium" id="authUsername" required>
+                        </div>
+                        
+                        <div class="mb-3 d-none" id="emailField">
+                            <label for="authEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control form-control-premium" id="authEmail">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="authPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control form-control-premium" id="authPassword" required>
+                        </div>
+                        
+                        <button type="submit" class="btn-premium w-100 py-3">Sign In</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
