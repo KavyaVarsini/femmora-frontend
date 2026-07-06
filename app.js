@@ -109,7 +109,7 @@ function showToast(message, type = 'success') {
     
     // Create toast
     const toast = document.createElement('div');
-    toast.className = 'premium-toast';
+    toast.className = 'toast premium-toast';
     toast.innerHTML = `
         <div class="toast-header">
             <strong class="me-auto">${type === 'success' ? 'Success' : 'Error'}</strong>
