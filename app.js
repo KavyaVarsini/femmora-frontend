@@ -1,4 +1,4 @@
-// Product Data
+// Product Data (Prices in Indian Rupees - ₹)
 const PRODUCTS = [
     { id: 1, name: 'Silk Evening Gown', price: 12499, image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&auto=format&fit=crop&q=80', category: 'Dresses', inStock: true },
     { id: 2, name: 'Cashmere Sweater', price: 8999, image: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w-800&auto=format&fit=crop&q=80', category: 'Tops', inStock: true },
