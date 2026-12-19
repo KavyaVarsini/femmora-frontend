@@ -1,14 +1,70 @@
-// Product Data (Prices in Indian Rupees - ₹)
+// Product Data (Prices in Indian Rupees - ₹, modeled after everyday Indian fashion stores like Myntra)
 const PRODUCTS = [
-    { id: 1, name: 'Silk Evening Gown', price: 12499, image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&auto=format&fit=crop&q=80', category: 'Dresses', inStock: true },
-    { id: 2, name: 'Cashmere Sweater', price: 8999, image: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w-800&auto=format&fit=crop&q=80', category: 'Tops', inStock: true },
-    { id: 3, name: 'Designer Denim Jacket', price: 11299, image: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&auto=format&fit=crop&q=80', category: 'Jackets', inStock: true },
-    { id: 4, name: 'Silk Palazzo Pants', price: 8499, image: 'https://images.unsplash.com/photo-1594633313593-bab3825d0caf?w=800&auto=format&fit=crop&q=80', category: 'Bottoms', inStock: true },
-    { id: 5, name: 'Red Carpet Gown', price: 24999, image: 'https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800&auto=format&fit=crop&q=80', category: 'Dresses', inStock: true },
-    { id: 6, name: 'Wool Blend Blazer', price: 13499, image: 'https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=800&auto=format&fit=crop&q=80', category: 'Jackets', inStock: true },
-    { id: 7, name: 'Linen Button-Down', price: 6499, image: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&auto=format&fit=crop&q=80', category: 'Tops', inStock: true },
-    { id: 8, name: 'Winter Wool Coat', price: 18999, image: 'https://i.pinimg.com/736x/e2/10/d8/e210d871259f0735ab897a83296d10e6.jpg', category: 'Jackets', inStock: true },
+    // Dresses
+    { id: 1, name: 'Red Flared Maxi Dress', price: 1899, mrp: 3999, image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&auto=format&fit=crop&q=80', category: 'Dresses', inStock: true },
+    { id: 5, name: 'Plum Off-Shoulder Bodycon Dress', price: 1499, mrp: 2999, image: 'https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800&auto=format&fit=crop&q=80', category: 'Dresses', inStock: true },
+    { id: 6, name: 'Denim Button-Down Shirt Dress', price: 1199, mrp: 2299, image: 'https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=800&auto=format&fit=crop&q=80', category: 'Dresses', inStock: true },
+    { id: 9, name: 'White Off-Shoulder Mini Dress', price: 999, mrp: 1999, image: 'https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=800&auto=format&fit=crop&q=80', category: 'Dresses', inStock: true },
+    { id: 4, name: 'Beige Crochet Knit Dress', price: 1099, mrp: 2199, image: 'https://images.unsplash.com/photo-1594633313593-bab3825d0caf?w=800&auto=format&fit=crop&q=80', category: 'Dresses', inStock: true },
+
+    // Tops
+    { id: 2, name: 'Black Printed Crewneck T-Shirt', price: 449, mrp: 899, image: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&auto=format&fit=crop&q=80', category: 'Tops', inStock: true },
+    { id: 7, name: 'Sage Green Cotton Basic Tee', price: 499, mrp: 999, image: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&auto=format&fit=crop&q=80', category: 'Tops', inStock: true },
+    { id: 10, name: 'Black Graphic Crop Top', price: 549, mrp: 1099, image: 'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=800&auto=format&fit=crop&q=80', category: 'Tops', inStock: true },
+    { id: 11, name: 'Beige Crochet Fringe Poncho', price: 899, mrp: 1799, image: 'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&auto=format&fit=crop&q=80', category: 'Tops', inStock: true },
+
+    // Jackets & Coats
+    { id: 3, name: 'Black Faux-Leather Biker Jacket', price: 1799, mrp: 3599, image: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&auto=format&fit=crop&q=80', category: 'Jackets', inStock: true },
+    { id: 8, name: 'Camel Double-Breasted Wool Coat', price: 2299, mrp: 4599, image: 'https://i.pinimg.com/736x/e2/10/d8/e210d871259f0735ab897a83296d10e6.jpg', category: 'Jackets', inStock: true },
+    { id: 12, name: 'Light Blue Sherpa Denim Jacket', price: 1599, mrp: 3199, image: 'https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=800&auto=format&fit=crop&q=80', category: 'Jackets', inStock: true },
+    { id: 13, name: 'Green Checked Longline Shacket', price: 1399, mrp: 2799, image: 'https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=800&auto=format&fit=crop&q=80', category: 'Jackets', inStock: true },
+    { id: 14, name: 'Pastel Blue Longline Trench Coat', price: 2199, mrp: 4299, image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&auto=format&fit=crop&q=80', category: 'Jackets', inStock: true },
+
+    // Bottoms
+    { id: 15, name: 'Patched Distressed Boyfriend Jeans', price: 1199, mrp: 2399, image: 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=800&auto=format&fit=crop&q=80', category: 'Bottoms', inStock: true },
+    { id: 16, name: 'Black Pleated Mini Skirt', price: 699, mrp: 1399, image: 'https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800&auto=format&fit=crop&q=80', category: 'Bottoms', inStock: true },
 ];
+
+// Calculate discount percentage from MRP
+function getDiscountPercent(price, mrp) {
+    if (!mrp || mrp <= price) return 0;
+    return Math.round(((mrp - price) / mrp) * 100);
+}
+
+// Format Indian Rupee amount
+function formatINR(amount) {
+    return `₹${Math.round(amount).toLocaleString('en-IN')}`;
+}
+
+// Reusable Product Card Renderer
+function renderProductCard(product, compact = false) {
+    const discount = getDiscountPercent(product.price, product.mrp);
+    return `
+        <div class="${compact ? 'col-md-6 col-lg-3' : 'col-md-6 col-lg-4 col-xl-3'} mb-4">
+            <div class="premium-card d-flex flex-column">
+                <div class="product-image-container">
+                    <img src="${product.image}" alt="${product.name}" class="product-image" loading="lazy">
+                    ${discount > 0 ? `<div class="product-badge">${discount}% OFF</div>` : ''}
+                    <button class="wishlist-btn ${isInWishlist(product.id) ? 'active' : ''}" data-product-id="${product.id}">
+                        <i class="fas fa-heart"></i>
+                    </button>
+                </div>
+                <div class="${compact ? 'p-3' : 'p-3 p-xl-4'} d-flex flex-column flex-grow-1">
+                    ${compact ? '' : `<p class="product-category mb-1">${product.category}</p>`}
+                    <h${compact ? '6' : '5'} class="product-title mb-2">${product.name}</h${compact ? '6' : '5'}>
+                    <div class="mt-auto">
+                        <div class="d-flex align-items-baseline flex-wrap gap-2 mb-3">
+                            <span class="product-price ${compact ? 'fs-6' : ''}">${formatINR(product.price)}</span>
+                            ${product.mrp && product.mrp > product.price ? `<span class="product-mrp">${formatINR(product.mrp)}</span>` : ''}
+                            ${discount > 0 ? `<span class="product-discount">(${discount}% off)</span>` : ''}
+                        </div>
+                        <button class="btn-premium btn-sm w-100" data-product-id="${product.id}">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+}
 
 // State Management
 let state = {
@@ -413,27 +469,7 @@ function renderHomePage() {
                         <button class="btn-premium" id="clear-search-btn">Clear Search</button>
                     </div>
                 </div>
-            ` : filteredProducts.map(product => `
-                <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
-                    <div class="premium-card">
-                        <div class="product-image-container">
-                            <img src="${product.image}" alt="${product.name}" class="product-image">
-                            <div class="product-badge">New</div>
-                            <button class="wishlist-btn ${isInWishlist(product.id) ? 'active' : ''}" data-product-id="${product.id}">
-                                <i class="fas fa-heart"></i>
-                            </button>
-                        </div>
-                        <div class="p-4">
-                            <p class="product-category mb-1">${product.category}</p>
-                            <h5 class="mb-2">${product.name}</h5>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <span class="product-price">₹${product.price.toLocaleString()}</span>
-                                <button class="btn-premium btn-sm" data-product-id="${product.id}">Add to Cart</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            `).join('')}
+            ` : filteredProducts.map(product => renderProductCard(product)).join('')}
         </div>
     `;
 }
@@ -451,39 +487,29 @@ function renderShopPage() {
         </div>
         
         <div class="row mb-5">
-            <div class="col-12">
-                <div class="category-filter">
+            <div class="col-12 d-flex flex-wrap justify-content-between align-items-center gap-3">
+                <div class="category-filter mb-0">
                     <button class="category-btn ${state.selectedCategory === 'all' ? 'active' : ''}" data-category="all">All</button>
                     <button class="category-btn ${state.selectedCategory === 'dresses' ? 'active' : ''}" data-category="dresses">Dresses</button>
                     <button class="category-btn ${state.selectedCategory === 'tops' ? 'active' : ''}" data-category="tops">Tops</button>
                     <button class="category-btn ${state.selectedCategory === 'jackets' ? 'active' : ''}" data-category="jackets">Jackets</button>
                     <button class="category-btn ${state.selectedCategory === 'bottoms' ? 'active' : ''}" data-category="bottoms">Bottoms</button>
                 </div>
+                <p class="text-muted mb-0">${filteredProducts.length} items</p>
             </div>
         </div>
         
         <div class="row">
-            ${filteredProducts.map(product => `
-                <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
-                    <div class="premium-card">
-                        <div class="product-image-container">
-                            <img src="${product.image}" alt="${product.name}" class="product-image">
-                            <div class="product-badge">Premium</div>
-                            <button class="wishlist-btn ${isInWishlist(product.id) ? 'active' : ''}" data-product-id="${product.id}">
-                                <i class="fas fa-heart"></i>
-                            </button>
-                        </div>
-                        <div class="p-4">
-                            <p class="product-category mb-1">${product.category}</p>
-                            <h5 class="mb-2">${product.name}</h5>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <span class="product-price">₹${product.price.toLocaleString()}</span>
-                                <button class="btn-premium btn-sm" data-product-id="${product.id}">Add to Cart</button>
-                            </div>
-                        </div>
+            ${filteredProducts.length === 0 ? `
+                <div class="col-12">
+                    <div class="empty-state">
+                        <i class="fas fa-search empty-state-icon"></i>
+                        <h4 class="mb-3">No products found</h4>
+                        <p class="text-muted mb-4">Try adjusting your search or filter</p>
+                        <button class="btn-premium" id="clear-search-btn">Clear Search</button>
                     </div>
                 </div>
-            `).join('')}
+            ` : filteredProducts.map(product => renderProductCard(product)).join('')}
         </div>
     `;
 }
@@ -539,25 +565,7 @@ function renderDashboardPage() {
             <div class="col-12">
                 <h3 class="premium-heading mb-4">Recently Viewed</h3>
                 <div class="row">
-                    ${PRODUCTS.slice(0, 4).map(product => `
-                        <div class="col-md-6 col-lg-3 mb-4">
-                            <div class="premium-card">
-                                <div class="product-image-container">
-                                    <img src="${product.image}" alt="${product.name}" class="product-image">
-                                    <button class="wishlist-btn ${isInWishlist(product.id) ? 'active' : ''}" data-product-id="${product.id}">
-                                        <i class="fas fa-heart"></i>
-                                    </button>
-                                </div>
-                                <div class="p-3">
-                                    <h6 class="mb-2">${product.name}</h6>
-                                    <div class="d-flex justify-content-between align-items-center">
-                                        <span class="product-price fs-6">₹${product.price.toLocaleString()}</span>
-                                        <button class="btn-premium btn-sm" data-product-id="${product.id}">Add to Cart</button>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    `).join('')}
+                    ${PRODUCTS.slice(0, 4).map(product => renderProductCard(product, true)).join('')}
                 </div>
             </div>
         </div>
@@ -567,6 +575,9 @@ function renderDashboardPage() {
 // Render Cart Page
 function renderCartPage() {
     const cartTotal = state.cart.reduce((sum, item) => sum + item.price * (item.quantity || 1), 0);
+    const shipping = cartTotal >= 999 ? 0 : 79;
+    const tax = Math.round(cartTotal * 0.05);
+    const grandTotal = cartTotal + shipping + tax;
     
     document.getElementById('page-content').innerHTML = `
         <div class="row mb-5">
@@ -623,20 +634,20 @@ function renderCartPage() {
                         <h4 class="mb-4">Order Summary</h4>
                         <div class="d-flex justify-content-between mb-2">
                             <span>Subtotal</span>
-                            <span>₹${cartTotal.toLocaleString()}</span>
+                            <span>${formatINR(cartTotal)}</span>
                         </div>
                         <div class="d-flex justify-content-between mb-2">
-                            <span>Shipping</span>
-                            <span>₹${cartTotal > 50000 ? '0' : '499'}</span>
+                            <span>Shipping ${shipping === 0 ? '<small class="text-success">(Free over ₹999)</small>' : ''}</span>
+                            <span>${shipping === 0 ? '<span class="text-success fw-semibold">FREE</span>' : formatINR(shipping)}</span>
                         </div>
                         <div class="d-flex justify-content-between mb-2">
-                            <span>Tax</span>
-                            <span>₹${(cartTotal * 0.18).toLocaleString()}</span>
+                            <span>Tax (GST 5%)</span>
+                            <span>${formatINR(tax)}</span>
                         </div>
                         <hr class="my-3">
                         <div class="d-flex justify-content-between mb-4">
                             <span class="fw-bold">Total</span>
-                            <span class="product-price fs-4">₹${(cartTotal + (cartTotal > 50000 ? 0 : 499) + (cartTotal * 0.18)).toLocaleString()}</span>
+                            <span class="product-price fs-4">${formatINR(grandTotal)}</span>
                         </div>
                         <button class="btn-premium w-100 py-3 mb-3" id="place-order-btn">Place Order</button>
                         <button class="btn-premium-outline w-100" data-page="shop">Continue Shopping</button>
@@ -670,26 +681,7 @@ function renderWishlistPage() {
             </div>
         ` : `
             <div class="row">
-                ${state.wishlist.map(product => `
-                    <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
-                        <div class="premium-card">
-                            <div class="product-image-container">
-                                <img src="${product.image}" alt="${product.name}" class="product-image">
-                                <button class="wishlist-btn active" data-product-id="${product.id}">
-                                    <i class="fas fa-heart"></i>
-                                </button>
-                            </div>
-                            <div class="p-4">
-                                <p class="product-category mb-1">${product.category}</p>
-                                <h5 class="mb-2">${product.name}</h5>
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <span class="product-price">₹${product.price.toLocaleString()}</span>
-                                    <button class="btn-premium btn-sm" data-product-id="${product.id}">Add to Cart</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                `).join('')}
+                ${state.wishlist.map(product => renderProductCard(product)).join('')}
             </div>
         `}
     `;
